@@ -3,9 +3,11 @@ index = 0
 def Solve_Maze():
 	change_hat(Hats.Gold_Hat)
 	global index
-	reuse_maze = True
+	reuse_maze = False
 	#Creates maze of mazeSize
 	mazeSize = get_world_size()
+	x, y = get_pos_x(), get_pos_y()
+	
 	if get_entity_type() != Entities.Hedge:
 		plant(Entities.Bush)
 		substance = mazeSize * 2**(num_unlocked(Unlocks.Mazes) - 1)

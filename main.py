@@ -3,8 +3,9 @@ import Pumpkin_f0
 import Plant_f0
 import Cacti_f0
 import Maze_f0
+import MazeTest
 
-farm_Type = 3
+farm_Type = 5
 #farm size 32x32 = 1024
 while True:
 	while num_drones() < max_drones():
@@ -22,3 +23,5 @@ while True:
 			Cacti_f0.cactus_drone()
 		elif farm_Type == 5:
 			Maze_f0.Solve_Maze()
+		elif farm_Type == 6:
+			MazeTest2.spawn_maze_drones()
